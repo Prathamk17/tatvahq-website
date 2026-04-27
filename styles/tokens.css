@@ -1,0 +1,223 @@
+/* ─── PRIMITIVE TOKENS ────────────────────────────────────────────────────── */
+:root {
+  /* Terracotta */
+  --primitive-terracotta-50: #FDF1ED;
+  --primitive-terracotta-100: #FAD9CC;
+  --primitive-terracotta-200: #F4B49A;
+  --primitive-terracotta-300: #EC8D68;
+  --primitive-terracotta-400: #E06B42;
+  --primitive-terracotta-500: #C4532A;
+  --primitive-terracotta-600: #A63E1A;
+  --primitive-terracotta-700: #832E10;
+  --primitive-terracotta-800: #5E1F08;
+  --primitive-terracotta-900: #3A1204;
+
+  /* Teal */
+  --primitive-teal-50: #E8F5F1;
+  --primitive-teal-100: #C0E5D9;
+  --primitive-teal-200: #88CCBA;
+  --primitive-teal-300: #50B09A;
+  --primitive-teal-400: #2A9480;
+  --primitive-teal-500: #0F7A66;
+  --primitive-teal-600: #0A6353;
+  --primitive-teal-700: #084D40;
+  --primitive-teal-800: #05382E;
+  --primitive-teal-900: #02221C;
+
+  /* Neutral (warm) */
+  --primitive-neutral-50: #F8F5F1;
+  --primitive-neutral-100: #EDE9E3;
+  --primitive-neutral-200: #D8D2C8;
+  --primitive-neutral-300: #BFB8AD;
+  --primitive-neutral-400: #9E9588;
+  --primitive-neutral-500: #7A7169;
+  --primitive-neutral-600: #5C544D;
+  --primitive-neutral-700: #3E3830;
+  --primitive-neutral-800: #2A2520;
+  --primitive-neutral-900: #171310;
+
+  /* White */
+  --primitive-white-pure: #FFFFFF;
+  --primitive-white-warm: #FDFBF8;
+
+  /* WhatsApp */
+  --primitive-whatsapp-green: #25D366;
+  --primitive-whatsapp-green-hover: #20BD5A;
+  --primitive-whatsapp-green-pressed: #1AAD4E;
+}
+
+/* ─── SEMANTIC TOKENS ─────────────────────────────────────────────────────── */
+:root {
+  /* ── CTA: Primary (terracotta filled) ── */
+  --color-cta-primary-bg:           var(--primitive-terracotta-500);
+  --color-cta-primary-bg-hover:     var(--primitive-terracotta-600);
+  --color-cta-primary-bg-pressed:   var(--primitive-terracotta-700);
+  --color-cta-primary-label:        var(--primitive-white-pure);
+  --color-cta-primary-border:       var(--primitive-terracotta-500);
+
+  /* ── CTA: Secondary (terracotta outline) ── */
+  --color-cta-secondary-bg:         var(--primitive-white-pure);
+  --color-cta-secondary-bg-hover:   var(--primitive-terracotta-50);
+  --color-cta-secondary-label:      var(--primitive-terracotta-500);
+  --color-cta-secondary-border:     var(--primitive-terracotta-500);
+
+  /* ── CTA: Ghost (neutral) ── */
+  --color-cta-ghost-bg:             transparent;
+  --color-cta-ghost-bg-hover:       var(--primitive-neutral-100);
+  --color-cta-ghost-label:          var(--primitive-neutral-700);
+  --color-cta-ghost-label-hover:    var(--primitive-neutral-900);
+
+  /* ── CTA: Primary — focus + disabled ── */
+  --color-cta-primary-focus-ring:        var(--primitive-terracotta-400);
+  --color-cta-primary-bg-disabled:       var(--primitive-terracotta-200);
+  --color-cta-primary-label-disabled:    var(--primitive-neutral-50);
+
+  /* ── CTA: Secondary — focus + disabled ── */
+  --color-cta-secondary-focus-ring:        var(--primitive-terracotta-400);
+  --color-cta-secondary-bg-disabled:       var(--primitive-neutral-50);
+  --color-cta-secondary-label-disabled:    var(--primitive-neutral-300);
+  --color-cta-secondary-border-disabled:   var(--primitive-neutral-200);
+
+  /* ── CTA: WhatsApp ── */
+  --color-cta-whatsapp-bg:          var(--primitive-whatsapp-green);
+  --color-cta-whatsapp-bg-hover:    var(--primitive-whatsapp-green-hover);
+  --color-cta-whatsapp-bg-pressed:  var(--primitive-whatsapp-green-pressed);
+  --color-cta-whatsapp-label:       var(--primitive-white-pure);
+  --color-cta-whatsapp-focus-ring:  var(--primitive-whatsapp-green);
+
+  /* ── Text ── */
+  --color-text-primary:             var(--primitive-neutral-900);
+  --color-text-secondary:           var(--primitive-neutral-600);
+  --color-text-tertiary:            var(--primitive-neutral-400);
+  --color-text-disabled:            var(--primitive-neutral-300);
+  --color-text-inverse:             var(--primitive-white-pure);
+  --color-text-on-accent:           var(--primitive-white-pure);
+  --color-text-accent:              var(--primitive-terracotta-500);
+  --color-text-accent-hover:        var(--primitive-terracotta-600);
+  --color-text-teal:                var(--primitive-teal-500);
+  --color-text-teal-hover:          var(--primitive-teal-600);
+
+  /* ── Surface ── */
+  --color-surface-page:             var(--primitive-white-warm);
+  --color-surface-primary:          var(--primitive-white-pure);
+  --color-surface-secondary:        var(--primitive-neutral-50);
+  --color-surface-tertiary:         var(--primitive-neutral-100);
+  --color-surface-inverse:          var(--primitive-neutral-900);
+  --color-surface-accent:           var(--primitive-terracotta-50);
+  --color-surface-accent-mid:       var(--primitive-terracotta-100);
+  --color-surface-teal:             var(--primitive-teal-50);
+  --color-surface-teal-mid:         var(--primitive-teal-100);
+
+  /* ── Border ── */
+  --color-border-default:           var(--primitive-neutral-200);
+  --color-border-subtle:            var(--primitive-neutral-100);
+  --color-border-strong:            var(--primitive-neutral-300);
+  --color-border-emphasis:          var(--primitive-neutral-300);
+  --color-border-accent:            var(--primitive-terracotta-300);
+  --color-border-teal:              var(--primitive-teal-300);
+
+  /* ── Icon ── */
+  --color-icon-primary:             var(--primitive-neutral-700);
+  --color-icon-secondary:           var(--primitive-neutral-400);
+  --color-icon-inverse:             var(--primitive-white-pure);
+  --color-icon-accent:              var(--primitive-terracotta-500);
+  --color-icon-teal:                var(--primitive-teal-500);
+
+  /* ── Section backgrounds ── */
+  --color-section-default-bg: var(--primitive-white-pure);
+  --color-section-subtle-bg:  var(--primitive-neutral-50);
+  --color-section-accent-bg:  var(--primitive-terracotta-50);
+
+  /* ── MetricCard ── */
+  --color-metricCard-bg:      var(--primitive-neutral-100);
+  --color-metricCard-number:  var(--primitive-terracotta-500);
+  --color-metricCard-label:   var(--primitive-neutral-800);
+  --color-metricCard-context: var(--primitive-neutral-400);
+
+  /* ── Card (shared) ── */
+  --color-card-bg:           var(--primitive-white-pure);
+  --color-card-border:       var(--primitive-neutral-200);
+  --color-card-borderHover:  var(--primitive-neutral-300);
+  --color-card-bgHover:      var(--primitive-neutral-50);
+  --color-card-divider:      var(--primitive-neutral-200);
+
+  /* ── AgentCard ── */
+  --color-agentCard-accent-radhika:  var(--primitive-terracotta-400);
+  --color-agentCard-accent-aadhya:   var(--primitive-teal-400);
+  --color-agentCard-name:            var(--primitive-neutral-900);
+  --color-agentCard-role:            var(--primitive-neutral-400);
+  --color-agentCard-body:            var(--primitive-neutral-600);
+  --color-agentCard-proof:           var(--primitive-neutral-600);
+  --color-agentCard-proofBg-radhika: var(--primitive-terracotta-50);
+  --color-agentCard-proofBg-aadhya:  var(--primitive-teal-50);
+  --color-agentCard-ctaLink:         var(--primitive-terracotta-500);
+
+  /* ── ValuePropBlock ── */
+  --color-valueProp-headline:     var(--primitive-neutral-900);
+  --color-valueProp-body:         var(--primitive-neutral-600);
+  --color-valueProp-proof:        var(--primitive-neutral-500);
+  --color-valueProp-proofBorder:  var(--primitive-terracotta-300);
+
+  /* ── TestimonialBlock ── */
+  --color-testimonial-bg:          var(--primitive-white-pure);
+  --color-testimonial-quoteMark:   var(--primitive-terracotta-200);
+  --color-testimonial-quote:       var(--primitive-neutral-800);
+  --color-testimonial-translation: var(--primitive-neutral-500);
+  --color-testimonial-avatarBg:    var(--primitive-terracotta-50);
+  --color-testimonial-initials:    var(--primitive-terracotta-600);
+  --color-testimonial-name:        var(--primitive-neutral-900);
+  --color-testimonial-role:        var(--primitive-neutral-400);
+
+  /* ── ComparisonTable ── */
+  --color-table-headerBg:          var(--primitive-neutral-900);
+  --color-table-headerLabel:       var(--primitive-white-pure);
+  --color-table-rowBg:             var(--primitive-white-pure);
+  --color-table-rowBgAlt:          var(--primitive-neutral-100);
+  --color-table-rowBgHover:        var(--primitive-terracotta-50);
+  --color-table-tatvahqCellBg:     var(--primitive-terracotta-100);
+  --color-table-tatvahqCellBorder: var(--primitive-terracotta-200);
+  --color-table-tatvahqCell:       var(--primitive-neutral-900);
+  --color-table-check:             var(--primitive-teal-500);
+  --color-table-cross:             var(--primitive-terracotta-500);
+  --color-table-dash:              var(--primitive-neutral-300);
+
+  /* ── FAQAccordionItem ── */
+  --color-faq-divider:         var(--primitive-neutral-200);
+  --color-faq-openBg:          var(--primitive-neutral-50);
+  --color-faq-question:        var(--primitive-neutral-800);
+  --color-faq-questionHover:   var(--primitive-terracotta-500);
+  --color-faq-focusRing:       var(--primitive-terracotta-400);
+  --color-faq-icon:            var(--primitive-neutral-400);
+  --color-faq-iconHover:       var(--primitive-terracotta-500);
+  --color-faq-answer:          var(--primitive-neutral-600);
+
+  /* ── Nav ── */
+  --color-nav-bg:                   var(--primitive-white-pure);
+  --color-nav-border:               var(--primitive-neutral-200);
+  --color-nav-link:                 var(--primitive-neutral-600);
+  --color-nav-link-hover:           var(--primitive-neutral-900);
+  --color-nav-link-active:          var(--primitive-terracotta-500);
+
+  /* ── Spacing ── */
+  --spacing-section-sm:  4rem;
+  --spacing-section:     5rem;
+  --spacing-section-md:  6rem;
+  --spacing-section-lg:  8rem;
+  --spacing-section-xl:  10rem;
+  --spacing-container:   1.5rem;
+
+  /* ── Border radius ── */
+  --radius-button: 0.5rem;
+  --radius-card:   0.75rem;
+  --radius-card-lg: 1rem;
+  --radius-pill:   9999px;
+
+  /* ── Shadow ── */
+  --shadow-sm:  0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md:  0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+  --shadow-lg:  0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl:  0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+
+  /* ── Typography ── */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}

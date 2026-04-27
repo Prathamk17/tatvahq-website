@@ -1,0 +1,36 @@
+/* Reusable text style classes */
+.text-display {
+  @apply text-5xl font-bold tracking-tight leading-tight;
+}
+
+.text-headline {
+  @apply text-4xl font-bold tracking-tight leading-tight;
+}
+
+.text-title {
+  @apply text-2xl font-semibold leading-snug;
+}
+
+.text-subtitle {
+  @apply text-xl font-medium leading-snug;
+}
+
+.text-body-lg {
+  @apply text-lg leading-relaxed;
+}
+
+.text-body {
+  @apply text-base leading-relaxed;
+}
+
+.text-body-sm {
+  @apply text-sm leading-relaxed;
+}
+
+.text-caption {
+  @apply text-xs leading-normal tracking-wide;
+}
+
+.text-label {
+  @apply text-sm font-medium tracking-wide uppercase;
+}
